@@ -27,8 +27,8 @@ Low ESG score  (30) → 70bp fee   ❌ penalized → fees fund regenerative desi
 |---------|--------|------|
 | [Stability Oracle](https://github.com/untitledfinancial/dpx-stability-oracle) | `stability.untitledfinancial.com` | FX rates · peg defense signals |
 | **ESG Oracle** | `esg.untitledfinancial.com` | ESG scores → settlement fees |
-| [Compliance Oracle](https://github.com/untitledfinancial/dpx-compliance-oracle) | `compliance.untitledfinancial.com` | VoP · FATF R16 · AML |
-| [DPX MCP Server](https://github.com/untitledfinancial/dpx-mcp) | `mcp.untitledfinancial.com` | 13 MCP tools for AI agents |
+| [Compliance Oracle](https://github.com/untitledfinancial/dpx-compliance-public) | `compliance.untitledfinancial.com` | VoP · FATF R16 · AML |
+| [DPX MCP Server](https://github.com/untitledfinancial/dpx-mcp) | `mcp.untitledfinancial.com` | 83 MCP tools for AI agents |
 
 ---
 
